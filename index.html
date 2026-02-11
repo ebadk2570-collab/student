@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fetch Students</title>
+</head>
+<body>
+  <h2>Open Console</h2>
+
+  <script>
+    fetch("students.json")
+      .then(response => response.json())
+      .then(data => {
+        console.log("Students Data:");
+        data.students.forEach(student => {
+          console.log(student.studentName);
+          console.log(student.classroom);
+          console.log(student.course);
+          console.log(student.gender);
+          console.log(student.city);
+          console.log(student.country);
+          console.log(student.semester);
+          console.log("-------------");
+        });
+      })
+      .catch(error => console.error(error));
+  </script>
+</body>
+</html>

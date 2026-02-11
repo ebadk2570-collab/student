@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "studentName": "ebad Khan",
+      "classroom": "AI-2025B",
+      "course": "HDSE",
+      "gender": "Male",
+      "city": "KARACHI",
+      "country": "Pakistan",
+      "semester": 2
+    },
+    {
+      "studentName": "ABDULLAH",
+      "classroom": "AI-2025B",
+      "course": "HDSE",
+      "gender": "M male",
+      "city": "Karachi",
+      "country": "Pakistan",
+      "semester": 2
+    }
+  ]
+}
